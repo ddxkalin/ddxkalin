@@ -6,7 +6,7 @@
 {
   "job": "co-founder & head of engineering",
   "companies": ["xheal","applauselab"],
-  "website": ["www.xheal.ai","www.applauselab.ai"],
+  "website": ["https://xheal.ai","https://applauselab.ai", "https://ddxkalin.github.io"],
   "interest": ["deeptech","traveling","healthcare","extreme_sports","entrepreneurship"],
 }
 ```
